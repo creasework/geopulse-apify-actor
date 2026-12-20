@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "GeoPulse AI Search & GEO Output",
+  "description": "Dataset of AI search readiness scores, AI-bot robots.txt matrices, /llms.txt status & generated Markdown, competitor comparisons, and printable report URLs.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "GEO Audit Results Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "llmsTxt": {
+      "type": "string",
+      "title": "Generated llms.txt (llms_txt mode)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/LLMS_TXT"
+    }
+  }
+}

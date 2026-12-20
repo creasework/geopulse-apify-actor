@@ -1,0 +1,37 @@
+{
+  "actorSpecification": 1,
+  "name": "geopulse-ai-search-audit",
+  "title": "GeoPulse — AI Search, GEO & llms.txt Auditor (ChatGPT, Claude, Perplexity)",
+  "description": "7-pillar AI Search & GEO readiness audit: check robots.txt access for OAI-SearchBot/ClaudeBot/PerplexityBot/GPTBot, validate & auto-generate /llms.txt, detect JS-blank shells, audit JSON-LD & WAF risk, and compare competitors — zero third-party LLM calls.",
+  "version": "1.0",
+  "categories": ["SEO_TOOLS", "AI", "AUTOMATION"],
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "GeoPulse AI Search & GEO Audits",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["url", "mode", "ok", "score", "grade", "llms_txt_exists", "blocked_bots", "report_url"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "url": { "label": "URL", "format": "link" },
+              "mode": { "label": "Mode", "format": "text" },
+              "ok": { "label": "OK", "format": "boolean" },
+              "score": { "label": "Score", "format": "number" },
+              "grade": { "label": "Grade", "format": "text" },
+              "llms_txt_exists": { "label": "/llms.txt", "format": "boolean" },
+              "blocked_bots": { "label": "Blocked Bots", "format": "array" },
+              "report_url": { "label": "Report", "format": "link" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

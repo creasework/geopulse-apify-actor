@@ -1,0 +1,36 @@
+{
+  "title": "GeoPulse AI Search & GEO Audit Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "description": "audit = 7-pillar GEO audit, llms_txt = audit + save generated /llms.txt to KV store, compare = side-by-side gap audit vs competitorUrl (Pro/Agency).",
+      "enum": ["audit", "llms_txt", "compare"],
+      "default": "audit"
+    },
+    "urls": {
+      "title": "URLs to Audit",
+      "type": "array",
+      "description": "Public website URLs to audit (up to 50 per run; in compare mode, uses the first URL as your_url).",
+      "editor": "stringList",
+      "prefill": ["https://example.com"],
+      "maxItems": 50
+    },
+    "competitorUrl": {
+      "title": "Competitor URL (compare mode)",
+      "type": "string",
+      "description": "Used when mode is 'compare' (requires a GeoPulse Pro or Agency API key).",
+      "editor": "textfield"
+    },
+    "apiKey": {
+      "title": "GeoPulse API Key (optional)",
+      "type": "string",
+      "description": "Leave empty to auto-mint a free GeoPulse key (no signup). BYO keys bypass Apify PPE charges.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": ["urls"]
+}
