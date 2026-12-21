@@ -31,8 +31,8 @@ Leave `apiKey` empty to auto-mint a **free key (no signup)**, or connect a direc
 
 > **Founding members:** use code **`FOUNDING20`** at checkout for **20% off your first 3 months**.
 
-- **Start Pro instantly (`€79/mo`):** https://geopulse.creasework.com/buy/instant?pack=pro_monthly&ref=apify
-- **Start Starter instantly (`€29/mo`):** https://geopulse.creasework.com/buy/instant?pack=starter_monthly&ref=apify
+- **Pro (`€79/mo`):** https://geopulse.creasework.com/pricing?ref=apify
+- **Starter (`€29/mo`):** https://geopulse.creasework.com/pricing?ref=apify
 - **Compare plans & live demo:** https://geopulse.creasework.com/pricing
 - **GitHub Action (`@v1`):** [`creasework/geopulse-action`](https://github.com/creasework/geopulse-action) · **CLI:** [`creasework/geopulse-cli`](https://github.com/creasework/geopulse-cli) · **MCP:** https://geopulse.creasework.com/mcp-server
 - **Support:** `hello@creasework.com`
