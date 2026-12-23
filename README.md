@@ -22,17 +22,19 @@ Operated by **Creasework** (`hello@creasework.com`).
 
 Leave `apiKey` empty to auto-mint a **free key (no signup)**, or connect a direct GeoPulse plan for continuous regression monitoring, Slack/Discord/webhook alerts, competitor compare API, and **6-tool remote MCP server** (2 months free on annual billing):
 
-| Plan | Monthly | Annual *(2 mo free)* | Highlights |
+| Plan | Monthly *(FOUNDING20 × 3 mo)* | Annual *(2 mo free)* | Highlights |
 | :--- | ---: | ---: | :--- |
-| **Free** | €0 | €0 | Instant key (`POST /v1/keys/free`), 7-pillar audit & `/llms.txt` generator |
-| **Starter** | **€29/mo** | €290/yr | Continuous GEO monitoring & webhook/Slack/Discord alerts |
-| **Pro** *(Most Popular)* | **€79/mo** | €790/yr | More domains + **Competitor Compare API** + MCP |
-| **Agency** | **€199/mo** | €1,990/yr | Multi-client monitoring & white-label printable GEO reports |
+| **Free** | €0 | €0 | **15 audits/mo**, instant key (`POST /v1/keys/free`), 7-pillar audit & `/llms.txt` generator |
+| **Solo** | **€7.20/mo** *(reg. €9)* | €90/yr | **2 domains daily**, **150 audits/mo** |
+| **Starter** | **€23.20/mo** *(reg. €29)* | €290/yr | Continuous GEO monitoring & webhook/Slack/Discord alerts |
+| **Pro** *(Most Popular)* | **€63.20/mo** *(reg. €79)* | €790/yr | More domains + **Competitor Compare API** + MCP |
+| **Agency** | **€159.20/mo** *(reg. €199)* | €1,990/yr | Multi-client monitoring & white-label printable GEO reports |
 
-> **Founding members:** use code **`FOUNDING20`** at checkout for **20% off your first 3 months**.
+> **Founding members:** **`FOUNDING20`** auto-applied at checkout for **20% off your first 3 months**.
 
-- **Pro (`€79/mo`):** https://geopulse.creasework.com/pricing?ref=apify
-- **Starter (`€29/mo`):** https://geopulse.creasework.com/pricing?ref=apify
+- **Solo (`€7.20/mo`, reg. €9):** https://geopulse.creasework.com/pricing?ref=apify
+- **Pro (`€63.20/mo`, reg. €79):** https://geopulse.creasework.com/pricing?ref=apify
+- **Starter (`€23.20/mo`, reg. €29):** https://geopulse.creasework.com/pricing?ref=apify
 - **Compare plans & live demo:** https://geopulse.creasework.com/pricing
 - **GitHub Action (`@v1`):** [`creasework/geopulse-action`](https://github.com/creasework/geopulse-action) · **CLI:** [`creasework/geopulse-cli`](https://github.com/creasework/geopulse-cli) · **MCP:** https://geopulse.creasework.com/mcp-server
 - **Support:** `hello@creasework.com`
